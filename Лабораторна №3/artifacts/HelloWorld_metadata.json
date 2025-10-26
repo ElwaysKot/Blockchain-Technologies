@@ -1,0 +1,72 @@
+{
+	"compiler": {
+		"version": "0.8.30+commit.73712a01"
+	},
+	"language": "Solidity",
+	"output": {
+		"abi": [
+			{
+				"inputs": [],
+				"name": "greet",
+				"outputs": [
+					{
+						"internalType": "string",
+						"name": "",
+						"type": "string"
+					}
+				],
+				"stateMutability": "view",
+				"type": "function"
+			},
+			{
+				"inputs": [
+					{
+						"internalType": "string",
+						"name": "_newGreet",
+						"type": "string"
+					}
+				],
+				"name": "setGreet",
+				"outputs": [],
+				"stateMutability": "nonpayable",
+				"type": "function"
+			}
+		],
+		"devdoc": {
+			"kind": "dev",
+			"methods": {},
+			"version": 1
+		},
+		"userdoc": {
+			"kind": "user",
+			"methods": {},
+			"version": 1
+		}
+	},
+	"settings": {
+		"compilationTarget": {
+			"contracts/test.sol": "HelloWorld"
+		},
+		"evmVersion": "prague",
+		"libraries": {},
+		"metadata": {
+			"bytecodeHash": "ipfs"
+		},
+		"optimizer": {
+			"enabled": false,
+			"runs": 200
+		},
+		"remappings": []
+	},
+	"sources": {
+		"contracts/test.sol": {
+			"keccak256": "0xfa0c7662d2d6986a2432215c0e14b8be28c2c8a09c82c1f44c419d91a87f418f",
+			"license": "MIT",
+			"urls": [
+				"bzz-raw://c16f860bfff1fdfcea11ddef5dd881fc787d0d3d6e975a24d9cb25ec4bc016fb",
+				"dweb:/ipfs/Qmd3fBFe1JPukrLz6Y7NEJdVGckDEMxtYw9kSQibw7JBUb"
+			]
+		}
+	},
+	"version": 1
+}
